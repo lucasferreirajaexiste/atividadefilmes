@@ -1,0 +1,7 @@
+.details {
+	display: flex;
+	gap: 20px;
+}
+.details img {
+	width: 300px;
+}
